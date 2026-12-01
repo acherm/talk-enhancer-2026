@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="lr-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+<marker id="lr-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/></marker>
+<marker id="lr-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+<marker id="lr-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a87700"/></marker>
+<marker id="lr-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#007a00"/></marker>
+</defs>
+<g>
+<path d="M40,110 L80,110 L92,122 L92,176 L40,176 Z" fill="#ffffff" stroke="#555566" stroke-width="1.8"/>
+<path d="M80,110 L80,122 L92,122" fill="#f3f3f6" stroke="#555566" stroke-width="1.2"/>
+<rect x="47" y="124" width="38" height="2.6" fill="#b8b8c8"/>
+<rect x="47" y="133" width="38" height="2.6" fill="#b8b8c8"/>
+<rect x="47" y="142" width="38" height="2.6" fill="#b8b8c8"/>
+<rect x="47" y="151" width="23" height="2.6" fill="#b8b8c8"/>
+<circle cx="100.0" cy="118.0" r="9" fill="#c8961e" stroke="#a87700" stroke-width="1.4"/>
+<text x="122.0" y="136.0" font-size="20" fill="#111111" font-weight="700">The scan, 1968</text>
+<text x="122.0" y="158.0" font-size="15" fill="#555566">181 pages: all that survives</text>
+<circle cx="52.0" cy="200.0" r="8" fill="#f3f3f6" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<path d="M48.4,196.4 L55.6,203.6 M55.6,196.4 L48.4,203.6" stroke="#9a9ab0" stroke-width="2" stroke-linecap="round"/>
+<text x="68.0" y="205.0" font-size="14.5" fill="#555566">her LISP program: lost</text>
+<circle cx="250.0" cy="200.0" r="8" fill="#f3f3f6" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<path d="M246.4,196.4 L253.6,203.6 M253.6,196.4 L246.4,203.6" stroke="#9a9ab0" stroke-width="2" stroke-linecap="round"/>
+<text x="266.0" y="205.0" font-size="14.5" fill="#555566">no traces · nothing in Software Heritage</text>
+</g>
+<g class="fragment">
+<path d="M308,4 L1162,4 Q1170,4 1170,12 L1170,80 Q1170,88 1162,88 L450,88 L422,116 L420,88 L308,88 Q300,88 300,80 L300,12 Q300,4 308,4 Z" fill="#ebebf7" stroke="#3333b3" stroke-width="1.6"/>
+<text x="314.0" y="25.0" font-size="14.5" fill="#3333b3" font-weight="700">My first prompt to Claude Code (27 Apr. 2026, 22:35)</text>
+<text x="314.0" y="45.0" font-size="14" fill="#111111" font-style="italic">“Consider the thesis of Barbara J. Huberman (1968) […] Please review this thesis, especially with a programming</text>
+<text x="314.0" y="63.0" font-size="14" fill="#111111" font-style="italic">and reproducibility points of view. I'd like to have a Python-like implementation of algorithms, make them run,</text>
+<text x="314.0" y="81.0" font-size="14" fill="#111111" font-style="italic">identify strengths and potentially unsound claims or unsupported properties.”</text>
+<path d="M372,142 L470,142" stroke="#cc0000" stroke-width="2.8" fill="none" stroke-dasharray="7 4" marker-end="url(#lr-r)"/>
+<circle cx="500.0" cy="142.0" r="10" fill="#ffffff" stroke="#cc0000" stroke-width="2" stroke-dasharray="3.8 2.2"/>
+<circle cx="526.0" cy="142.0" r="10" fill="#ffffff" stroke="#cc0000" stroke-width="2" stroke-dasharray="3.8 2.2"/>
+<circle cx="552.0" cy="142.0" r="10" fill="#ffffff" stroke="#cc0000" stroke-width="2" stroke-dasharray="3.8 2.2"/>
+<text x="588.0" y="136.0" font-size="20" fill="#111111" font-weight="700">The program, regenerated</text>
+<text x="588.0" y="158.0" font-size="15" fill="#555566">Python · Claude Code (Opus 4.7) and me</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M890,142 L944,142" stroke="#555566" stroke-width="2.8" fill="none" marker-end="url(#lr-g)"/>
+<circle cx="966" cy="142" r="7" fill="#007a00"/>
+<path d="M962.5,142 L965,145 L970,139" stroke="#ffffff" stroke-width="2" fill="none"/>
+<text x="984.0" y="136.0" font-size="20" fill="#111111" font-weight="700">Evidence</text>
+<text x="984.0" y="158.0" font-size="15" fill="#555566">for or against each claim</text>
+</g>
+<g class="fragment">
+<rect x="20" y="228" width="340" height="104" rx="8" fill="#f6f6f9" stroke="#555566" stroke-width="1.6"/>
+<text x="32.0" y="250.0" font-size="15.5" fill="#555566" font-weight="700">① Read</text>
+<text x="32.0" y="272.0" font-size="15.5" fill="#111111">vision LLMs + OCR, cross-checked</text>
+<text x="32.0" y="292.0" font-size="15.5" fill="#111111">figures: a 2nd LLM… and me</text>
+<text x="32.0" y="312.0" font-size="15.5" fill="#111111">the thesis re-typeset (LaTeX)</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<rect x="420" y="228" width="360" height="104" rx="8" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+<text x="432.0" y="250.0" font-size="15.5" fill="#cc0000" font-weight="700">② Re-implement, and map</text>
+<text x="432.0" y="272.0" font-size="15.5" fill="#111111">stages, progress, disaster: 3 endgames</text>
+<text x="432.0" y="292.0" font-size="15.5" fill="#111111">each passage of the thesis → a function</text>
+<text x="432.0" y="312.0" font-size="15.5" fill="#111111">71 entries, each tagged</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<rect x="840" y="228" width="330" height="104" rx="8" fill="#e8f3e8" stroke="#007a00" stroke-width="1.6"/>
+<text x="852.0" y="250.0" font-size="15.5" fill="#007a00" font-weight="700">③ Check</text>
+<text x="852.0" y="272.0" font-size="15.5" fill="#111111">replay the games printed in 1968</text>
+<text x="852.0" y="292.0" font-size="15.5" fill="#111111">every KRK Black move: 1,003,992</text>
+<text x="852.0" y="312.0" font-size="15.5" fill="#111111">random games · Lean (2 positions)</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M600,334 L600,368" stroke="#cc0000" stroke-width="2.4" fill="none" marker-end="url(#lr-r)"/>
+<rect x="250" y="372" width="700" height="176" rx="8" fill="#ffffff" stroke="#cc0000" stroke-width="1.6" stroke-dasharray="7 4"/>
+<rect x="886.0" y="380.0" width="53.2" height="39.9" rx="5.7" fill="#ffffff" stroke="#3333b3" stroke-width="1.4"/>
+<path d="M912.6,393.3 L897.4,406.6" stroke="#3333b3" stroke-width="1.4"/>
+<path d="M912.6,393.3 L912.6,406.6" stroke="#3333b3" stroke-width="1.4"/>
+<path d="M912.6,393.3 L927.8,406.6" stroke="#3333b3" stroke-width="1.4"/>
+<rect x="904.0" y="384.8" width="17.1" height="8.5" rx="1.9" fill="#3333b3"/>
+<rect x="890.8" y="406.6" width="13.3" height="8.5" rx="1.9" fill="#ffffff" stroke="#3333b3" stroke-width="1.3"/>
+<rect x="906.0" y="406.6" width="13.3" height="8.5" rx="1.9" fill="#ffffff" stroke="#3333b3" stroke-width="1.3"/>
+<rect x="921.1" y="406.6" width="13.3" height="8.5" rx="1.9" fill="#ffffff" stroke="#3333b3" stroke-width="1.3"/>
+<circle cx="897.4" cy="406.6" r="2.7" fill="#3333b3"/>
+<path d="M912.6,400.9 A7.6,7.6 0 0 0 918.3,398.3" stroke="#3333b3" stroke-width="1.5" fill="none"/>
+<text x="264.0" y="394.0" font-size="15.5" fill="#cc0000" font-weight="700">What the prose leaves open: the variability, as a feature model</text>
+<text x="266.0" y="418.0" font-size="14.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">Liskov_program</text>
+<text x="420.0" y="418.0" font-size="14" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">// a variant = one choice per line</text>
+<text x="266.0" y="437.0" font-size="14.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  endgame:      KRK | KBBK | KBNK</text>
+<text x="266.0" y="456.0" font-size="14.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  search_order: depth_first | breadth_first</text>
+<text x="720.0" y="456.0" font-size="14" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">// not stated</text>
+<text x="266.0" y="475.0" font-size="14.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  search_depth: 3 | … | 8</text>
+<text x="720.0" y="475.0" font-size="14" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">// 8 in 1968, 3 ours</text>
+<text x="266.0" y="494.0" font-size="14.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  move_order:   ?</text>
+<text x="720.0" y="494.0" font-size="14" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">// not stated</text>
+<text x="266.0" y="513.0" font-size="14.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  stage_2:      as_typed | strict</text>
+<text x="720.0" y="513.0" font-size="14" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">// next slide</text>
+<text x="264.0" y="536.0" font-size="15" fill="#111111" font-weight="700">1968: one variant, in LISP, lost · 2026: a few variants, in Python… which one was hers?</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<circle cx="1066" cy="398.5" r="10.0" fill="#ffffff" stroke="#555566" stroke-width="2"/>
+<path d="M1048.5,433.5 Q1048.5,413.5 1066,413.5 Q1083.5,413.5 1083.5,433.5 Z" fill="#ffffff" stroke="#555566" stroke-width="2"/>
+<text x="1066.0" y="458.0" font-size="15" fill="#111111" text-anchor="middle" font-weight="700">me, in the loop:</text>
+<text x="1066.0" y="478.0" font-size="13.5" fill="#555566" text-anchor="middle" font-style="italic">“have you implemented</text>
+<text x="1066.0" y="494.0" font-size="13.5" fill="#555566" text-anchor="middle" font-style="italic">everything?”</text>
+<text x="1066.0" y="512.0" font-size="13.5" fill="#555566" text-anchor="middle" font-style="italic">“…but where is this code?”</text>
+<text x="1066.0" y="536.0" font-size="14.5" fill="#111111" text-anchor="middle" font-weight="700">98 commits in 11 days</text>
+<path d="M1005,336 C1010,364 1040,382 1056,390" stroke="#555566" stroke-width="2.2" fill="none" marker-end="url(#lr-g)"/>
+<circle cx="124" cy="398.5" r="10.0" fill="#ffffff" stroke="#555566" stroke-width="2"/>
+<path d="M106.5,433.5 Q106.5,413.5 124,413.5 Q141.5,413.5 141.5,433.5 Z" fill="#ffffff" stroke="#555566" stroke-width="2"/>
+<text x="124.0" y="458.0" font-size="15" fill="#111111" text-anchor="middle" font-weight="700">doubt, both sides:</text>
+<text x="124.0" y="478.0" font-size="13.5" fill="#555566" text-anchor="middle" font-style="italic">“a risk is to state that it's</text>
+<text x="124.0" y="494.0" font-size="13.5" fill="#555566" text-anchor="middle" font-style="italic">wrong, whereas in fact it was</text>
+<text x="124.0" y="510.0" font-size="13.5" fill="#555566" text-anchor="middle" font-style="italic">due to bad OCR handling…”</text>
+<text x="124.0" y="536.0" font-size="14.5" fill="#111111" text-anchor="middle" font-weight="700">the agent: “verified”…</text>
+</g>
+</svg>

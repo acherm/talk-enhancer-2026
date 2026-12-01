@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 432" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="dv2-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+<marker id="dv2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/></marker>
+<marker id="dv2-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+<marker id="dv2-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a87700"/></marker>
+<marker id="dv2-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#007a00"/></marker>
+</defs>
+<g>
+<path d="M76,42 L76,294" stroke="#d6d6e2" stroke-width="2"/>
+<rect x="650" y="8" width="352" height="384" rx="8" fill="#f6f6f9" stroke="#c9c9d6" stroke-width="1.2"/>
+<rect x="650" y="8" width="352" height="26" rx="8" fill="#3333b3"/>
+<rect x="650" y="22" width="352" height="12" fill="#3333b3"/>
+<text x="662.0" y="26.0" font-size="13" fill="#ffffff" font-weight="700">the feature model (UVL-like): an excerpt</text>
+<text x="76.0" y="17.0" font-size="12.5" fill="#3333b3" text-anchor="middle" font-weight="700" letter-spacing="0.08em">VARIABILITY LAYERS</text>
+<rect x="950.0" y="2.0" width="42.0" height="31.5" rx="4.5" fill="#ffffff" stroke="#3333b3" stroke-width="1.4"/>
+<path d="M971.0,12.5 L959.0,23.0" stroke="#3333b3" stroke-width="1.2"/>
+<path d="M971.0,12.5 L971.0,23.0" stroke="#3333b3" stroke-width="1.2"/>
+<path d="M971.0,12.5 L983.0,23.0" stroke="#3333b3" stroke-width="1.2"/>
+<rect x="964.2" y="5.8" width="13.5" height="6.8" rx="1.5" fill="#3333b3"/>
+<rect x="953.8" y="23.0" width="10.5" height="6.8" rx="1.5" fill="#ffffff" stroke="#3333b3" stroke-width="1.1"/>
+<rect x="965.8" y="23.0" width="10.5" height="6.8" rx="1.5" fill="#ffffff" stroke="#3333b3" stroke-width="1.1"/>
+<rect x="977.8" y="23.0" width="10.5" height="6.8" rx="1.5" fill="#ffffff" stroke="#3333b3" stroke-width="1.1"/>
+<circle cx="959.0" cy="23.0" r="2.1" fill="#3333b3"/>
+<path d="M971.0,18.5 A6.0,6.0 0 0 0 975.5,16.5" stroke="#3333b3" stroke-width="1.2" fill="none"/>
+<text x="662.0" y="48.0" font-size="11.5" fill="#111111" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">study</text>
+<rect x="10" y="71" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="89.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">parameters</text>
+<text x="232.0" y="89.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">cost fct</text>
+<rect x="239" y="72" width="131.9" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="252.9" y="89.0" font-size="12" fill="#111111" text-anchor="middle">mi</text>
+<path d="M266.8,72 L266.8,96" stroke="#d6d6e2" stroke-width="1"/>
+<text x="284.2" y="89.0" font-size="12" fill="#111111" text-anchor="middle">nmi</text>
+<path d="M301.5,72 L301.5,96" stroke="#d6d6e2" stroke-width="1"/>
+<text x="318.9" y="89.0" font-size="12" fill="#111111" text-anchor="middle">ecc</text>
+<path d="M336.2,72 L336.2,96" stroke="#d6d6e2" stroke-width="1"/>
+<text x="353.6" y="89.0" font-size="12" fill="#111111" text-anchor="middle">ncc</text>
+<text x="388.9" y="89.0" font-size="12.5" fill="#555566" font-weight="700" font-style="italic">+ dozens more (previous slide)</text>
+<text x="662.0" y="104.0" font-size="11.5" fill="#555566" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">  analysis          // slide 17: 90 features</text>
+<text x="662.0" y="118.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    cost_function: mi | nmi | ecc | ncc</text>
+<text x="662.0" y="132.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    hrf: canonical | temporal | …</text>
+<text x="662.0" y="146.0" font-size="11.5" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">    …          // 90 features in all</text>
+</g>
+<g>
+<rect x="10" y="29" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="47.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">data</text>
+<text x="232.0" y="47.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">dataset</text>
+<rect x="239" y="30" width="138.6" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="273.6" y="47.0" font-size="12" fill="#111111" text-anchor="middle">auditory</text>
+<path d="M308.2,30 L308.2,54" stroke="#d6d6e2" stroke-width="1"/>
+<text x="332.4" y="47.0" font-size="12" fill="#111111" text-anchor="middle">NARPS</text>
+<path d="M356.7,30 L356.7,54" stroke="#d6d6e2" stroke-width="1"/>
+<text x="367.1" y="47.0" font-size="12" fill="#555566" text-anchor="middle">…</text>
+<text x="459.6" y="47.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">subjects</text>
+<rect x="466.59999999999997" y="30" width="69.6" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="477.0" y="47.0" font-size="12" fill="#111111" text-anchor="middle">1</text>
+<path d="M487.5,30 L487.5,54" stroke="#d6d6e2" stroke-width="1"/>
+<text x="501.4" y="47.0" font-size="12" fill="#111111" text-anchor="middle">16</text>
+<path d="M515.3,30 L515.3,54" stroke="#d6d6e2" stroke-width="1"/>
+<text x="525.8" y="47.0" font-size="12" fill="#555566" text-anchor="middle">…</text>
+<rect class="tour-hl" x="654" y="51" width="344" height="45" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="24" width="640" height="36" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="62.0" font-size="11.5" fill="#111111" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">  data</text>
+<text x="662.0" y="76.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    dataset:  auditory | NARPS | …</text>
+<text x="662.0" y="90.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    subjects: 1 | 16 | …</text>
+</g>
+<g>
+<rect x="10" y="113" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="131.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">versions</text>
+<text x="232.0" y="131.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">tool</text>
+<rect x="239" y="114" width="166.4" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="263.2" y="131.0" font-size="12" fill="#111111" text-anchor="middle">SPM12</text>
+<path d="M287.5,114 L287.5,138" stroke="#d6d6e2" stroke-width="1"/>
+<text x="308.3" y="131.0" font-size="12" fill="#111111" text-anchor="middle">SPM8</text>
+<path d="M329.1,114 L329.1,138" stroke="#d6d6e2" stroke-width="1"/>
+<text x="346.5" y="131.0" font-size="12" fill="#111111" text-anchor="middle">FSL</text>
+<path d="M363.8,114 L363.8,138" stroke="#d6d6e2" stroke-width="1"/>
+<text x="384.6" y="131.0" font-size="12" fill="#111111" text-anchor="middle">AFNI</text>
+<rect x="10" y="155" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="173.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">libraries</text>
+<text x="232.0" y="173.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">libm</text>
+<rect x="239" y="156" width="69.4" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="256.4" y="173.0" font-size="12" fill="#111111" text-anchor="middle">old</text>
+<path d="M273.7,156 L273.7,180" stroke="#d6d6e2" stroke-width="1"/>
+<text x="291.1" y="173.0" font-size="12" fill="#111111" text-anchor="middle">new</text>
+<text x="390.4" y="173.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">BLAS</text>
+<rect x="397.4" y="156" width="166.2" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="435.4" y="173.0" font-size="12" fill="#111111" text-anchor="middle">reference</text>
+<path d="M473.5,156 L473.5,180" stroke="#d6d6e2" stroke-width="1"/>
+<text x="508.1" y="173.0" font-size="12" fill="#111111" text-anchor="middle">OpenBLAS</text>
+<path d="M542.7,156 L542.7,180" stroke="#d6d6e2" stroke-width="1"/>
+<text x="553.2" y="173.0" font-size="12" fill="#555566" text-anchor="middle">…</text>
+<rect class="tour-hl" x="654" y="149" width="344" height="17" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="108" width="640" height="78" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="160.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  tool:   SPM12 | SPM8 | FSL | AFNI</text>
+<rect class="tour-hl" x="654" y="163" width="344" height="45" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="108" width="640" height="78" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="174.0" font-size="11.5" fill="#111111" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">  libraries</text>
+<text x="662.0" y="188.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    libm: old | new</text>
+<text x="662.0" y="202.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    blas: reference | OpenBLAS | …</text>
+</g>
+<g>
+<rect x="10" y="197" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="215.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">compiler + flags</text>
+<text x="232.0" y="215.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">compiler</text>
+<rect x="239" y="198" width="90.3" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="256.4" y="215.0" font-size="12" fill="#111111" text-anchor="middle">gcc</text>
+<path d="M273.7,198 L273.7,222" stroke="#d6d6e2" stroke-width="1"/>
+<text x="291.1" y="215.0" font-size="12" fill="#111111" text-anchor="middle">icc</text>
+<path d="M308.4,198 L308.4,222" stroke="#d6d6e2" stroke-width="1"/>
+<text x="318.8" y="215.0" font-size="12" fill="#555566" text-anchor="middle">…</text>
+<text x="411.3" y="215.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">flags</text>
+<rect x="418.29999999999995" y="198" width="90.3" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="435.6" y="215.0" font-size="12" fill="#111111" text-anchor="middle" font-family="'Latin Modern Mono', Menlo, monospace">-O2</text>
+<path d="M453.0,198 L453.0,222" stroke="#d6d6e2" stroke-width="1"/>
+<text x="470.3" y="215.0" font-size="12" fill="#111111" text-anchor="middle" font-family="'Latin Modern Mono', Menlo, monospace">-O3</text>
+<path d="M487.7,198 L487.7,222" stroke="#d6d6e2" stroke-width="1"/>
+<text x="498.1" y="215.0" font-size="12" fill="#555566" text-anchor="middle">…</text>
+<rect x="10" y="239" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="257.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">OS</text>
+<text x="232.0" y="257.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">system</text>
+<rect x="239" y="240" width="200.7" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="263.2" y="257.0" font-size="12" fill="#111111" text-anchor="middle">Linux</text>
+<path d="M287.5,240 L287.5,264" stroke="#d6d6e2" stroke-width="1"/>
+<text x="325.6" y="257.0" font-size="12" fill="#111111" text-anchor="middle">OS X 10.5</text>
+<path d="M363.6,240 L363.6,264" stroke="#d6d6e2" stroke-width="1"/>
+<text x="401.7" y="257.0" font-size="12" fill="#111111" text-anchor="middle">OS X 10.6</text>
+<rect x="10" y="281" width="132" height="26" rx="13" fill="#3333b3"/>
+<text x="76.0" y="299.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">hardware</text>
+<text x="232.0" y="299.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">CPU</text>
+<rect x="239" y="282" width="117.9" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="263.2" y="299.0" font-size="12" fill="#111111" text-anchor="middle">Intel</text>
+<path d="M287.5,282 L287.5,306" stroke="#d6d6e2" stroke-width="1"/>
+<text x="304.9" y="299.0" font-size="12" fill="#111111" text-anchor="middle">AMD</text>
+<path d="M322.2,282 L322.2,306" stroke="#d6d6e2" stroke-width="1"/>
+<text x="339.6" y="299.0" font-size="12" fill="#111111" text-anchor="middle">ARM</text>
+<text x="438.9" y="299.0" font-size="12" fill="#555566" text-anchor="end" font-style="italic">machine</text>
+<rect x="445.9" y="282" width="83.4" height="24" rx="12" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<text x="463.2" y="299.0" font-size="12" fill="#111111" text-anchor="middle">Mac</text>
+<path d="M480.6,282 L480.6,306" stroke="#d6d6e2" stroke-width="1"/>
+<text x="494.5" y="299.0" font-size="12" fill="#111111" text-anchor="middle">HP</text>
+<path d="M508.4,282 L508.4,306" stroke="#d6d6e2" stroke-width="1"/>
+<text x="518.9" y="299.0" font-size="12" fill="#555566" text-anchor="middle">…</text>
+<rect class="tour-hl" x="654" y="205" width="344" height="31" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="192" width="640" height="120" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="216.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  compiler: gcc | icc | …</text>
+<text x="662.0" y="230.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  flags:    -O2 | -O3 | …</text>
+<rect class="tour-hl" x="654" y="233" width="344" height="17" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="192" width="640" height="120" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="244.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  os:     Linux | OS X 10.5 | OS X 10.6</text>
+<rect class="tour-hl" x="654" y="247" width="344" height="45" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="192" width="640" height="120" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="258.0" font-size="11.5" fill="#111111" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">  hardware</text>
+<text x="662.0" y="272.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    cpu:     Intel | AMD | ARM</text>
+<text x="662.0" y="286.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">    machine: Mac | HP | …</text>
+</g>
+<g>
+<rect class="tour-hl" x="654" y="295" width="344" height="59" rx="4" fill="#fff3c4"/>
+<rect class="tour-hl" x="2" y="24" width="640" height="288" rx="10" fill="none" stroke="#e0a800" stroke-width="2.4"/>
+<text x="662.0" y="306.0" font-size="11.5" fill="#111111" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">constraints</text>
+<text x="662.0" y="320.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  ("OS X 10.5" | "OS X 10.6") => Mac</text>
+<text x="662.0" y="334.0" font-size="11.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">  Mac => !AMD</text>
+<text x="662.0" y="348.0" font-size="11.5" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">  …</text>
+<text x="10.0" y="344.0" font-size="13" fill="#555566" font-style="italic">only an excerpt: the analysis layer alone has 27,648 valid configurations (previous slide);</text>
+<text x="10.0" y="362.0" font-size="13" fill="#555566" font-style="italic">with these few options below, tens of millions of combinations (constraints included)… and each real layer has many more</text>
+</g>
+<g class="fragment">
+<rect x="268.8" y="74" width="30.7" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="241.0" y="32" width="65.2" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="468.6" y="32" width="16.9" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="241.0" y="116" width="44.5" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="241.0" y="158" width="30.7" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="399.4" y="158" width="72.1" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="241.0" y="200" width="30.7" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="420.3" y="200" width="30.7" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="289.5" y="242" width="72.1" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="241.0" y="284" width="44.5" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<rect x="447.9" y="284" width="30.7" height="20" rx="10" fill="#c8961e" fill-opacity="0.55" stroke="#a87700" stroke-width="2"/>
+<image href="assets/figs/dv-brainmap.png" x="1043" y="40" width="86" height="80"/>
+<rect x="1039" y="36" width="94" height="88" rx="8" fill="none" stroke="#a87700" stroke-width="2.4"/>
+<text x="1086.0" y="140.0" font-size="12.5" fill="#7a5500" text-anchor="middle" font-weight="700">the published</text>
+<text x="1086.0" y="155.0" font-size="12.5" fill="#7a5500" text-anchor="middle" font-weight="700">configuration</text>
+<text x="10" y="398" font-size="12.5" fill="#111111"><tspan font-weight="700" fill="#7a5500">configuration A = a variant:</tspan> auditory · 1 · nmi · SPM12 · old · reference · gcc · -O2 · OS X 10.5 · Intel · Mac</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<rect x="337.2" y="71" width="32.7" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="240.0" y="29" width="67.2" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="467.6" y="29" width="18.9" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="288.5" y="113" width="39.6" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="274.7" y="155" width="32.7" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="474.5" y="155" width="67.2" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="274.7" y="197" width="32.7" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="454.0" y="197" width="32.7" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="240.0" y="239" width="46.5" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="288.5" y="281" width="32.7" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<rect x="481.6" y="281" width="25.8" height="26" rx="13" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5 3"/>
+<text x="1086.0" y="186.0" font-size="14" fill="#cc0000" text-anchor="middle" font-weight="700">the same map?</text>
+<image href="assets/figs/dv-brain2.png" x="1048" y="204" width="76" height="84"/>
+<rect x="1039" y="200" width="94" height="92" rx="8" fill="none" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="1086.0" y="310.0" font-size="12.5" fill="#cc0000" text-anchor="middle" font-weight="700">another</text>
+<text x="1086.0" y="325.0" font-size="12.5" fill="#cc0000" text-anchor="middle" font-weight="700">configuration</text>
+<text x="10" y="420" font-size="12.5" fill="#111111"><tspan font-weight="700" fill="#cc0000">configuration B = another variant:</tspan> auditory · 1 · ncc · SPM8 · new · OpenBLAS · icc · -O3 · Linux · AMD · HP</text>
+</g>
+</svg>

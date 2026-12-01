@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 520" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="rp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+    <marker id="rp-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+    <g id="rp-q"><circle r="11" fill="#cc0000"/><text y="5.5" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">?</text></g>
+  </defs>
+
+  <!-- step 0: (1) read the paper -->
+  <g>
+    <path d="M40,64 L188,64 L210,86 L210,264 L40,264 Z" fill="#ffffff" stroke="#555566" stroke-width="2"/>
+    <path d="M188,64 L188,86 L210,86" fill="#ececf2" stroke="#555566" stroke-width="1.5"/>
+    <rect x="56" y="80" width="110" height="7" fill="#333344"/>
+    <rect x="56" y="92" width="70" height="5" fill="#8a8a9a"/>
+    <rect x="56" y="106" width="138" height="3" fill="#b8b8c8"/>
+    <rect x="56" y="113" width="138" height="3" fill="#b8b8c8"/>
+    <rect x="56" y="120" width="100" height="3" fill="#b8b8c8"/>
+    <rect x="56" y="132" width="64" height="40" fill="#ffffff" stroke="#555566" stroke-width="1.2"/>
+    <path d="M56,142 L120,142 M56,152 L120,152 M56,162 L120,162 M78,132 L78,172 M100,132 L100,172" stroke="#555566" stroke-width="0.8"/>
+    <path d="M132,132 L132,172 L194,172" stroke="#555566" stroke-width="1.2" fill="none"/>
+    <rect x="138" y="150" width="9" height="22" fill="#3333b3"/>
+    <rect x="151" y="140" width="9" height="32" fill="#3333b3"/>
+    <rect x="164" y="156" width="9" height="16" fill="#3333b3"/>
+    <rect x="177" y="145" width="9" height="27" fill="#3333b3"/>
+    <rect x="56" y="182" width="138" height="38" fill="#ebebf7" stroke="#3333b3" stroke-width="1"/>
+    <text x="62" y="194" font-size="10" font-weight="700" fill="#3333b3">Algorithm 1</text>
+    <rect x="66" y="200" width="90" height="2.5" fill="#3333b3"/>
+    <rect x="74" y="206" width="104" height="2.5" fill="#3333b3"/>
+    <rect x="74" y="212" width="70" height="2.5" fill="#3333b3"/>
+    <rect x="54" y="227" width="142" height="15" fill="#f2c94c" opacity="0.6"/>
+    <text x="60" y="238.5" font-size="10.5" font-style="italic" fill="#111">“significant, p &lt; 0.05”</text>
+    <rect x="56" y="249" width="138" height="3" fill="#b8b8c8"/>
+    <rect x="56" y="256" width="90" height="3" fill="#b8b8c8"/>
+    <g stroke="#9a9ab0" stroke-width="1.2">
+      <path d="M198,113 L218,113"/><path d="M198,152 L218,152"/><path d="M198,201 L218,201"/><path d="M198,235 L218,235"/>
+    </g>
+    <g font-size="15" fill="#333">
+      <text x="222" y="118">prose</text>
+      <text x="222" y="157">tables, figures</text>
+      <text x="222" y="206">algorithms</text>
+      <text x="222" y="240">claims</text>
+    </g>
+    <text x="170" y="296" font-size="18" font-weight="700" fill="#111" text-anchor="middle">① Read the paper</text>
+    <text x="170" y="317" font-size="14" fill="#555566" text-anchor="middle">what exactly is claimed, and how?</text>
+  </g>
+
+  <!-- step 1: (2) dig into the artifacts -->
+  <g>
+    <path d="M322,164 L350,164" stroke="#555566" stroke-width="2.4" marker-end="url(#rp-g)"/>
+    <path d="M360,84 L378,84 L384,90 L404,90 L404,120 L360,120 Z" fill="#fbf3dc" stroke="#a87700" stroke-width="1.8"/>
+    <text x="416" y="98" font-size="17" font-weight="700" fill="#111">code</text>
+    <text x="416" y="117" font-size="13.5" fill="#a87700" font-family="'Latin Modern Mono', Menlo, monospace">swh:1:dir:…</text>
+    <ellipse cx="382" cy="150" rx="22" ry="6" fill="#ebebf7" stroke="#3333b3" stroke-width="1.6"/>
+    <path d="M360,150 L360,178 A22,6 0 0 0 404,178 L404,150" fill="#ebebf7" stroke="#3333b3" stroke-width="1.6"/>
+    <path d="M360,164 A22,6 0 0 0 404,164" fill="none" stroke="#3333b3" stroke-width="1"/>
+    <text x="416" y="166" font-size="17" font-weight="700" fill="#111">data</text>
+    <text x="416" y="185" font-size="13.5" fill="#555566">DOI, Zenodo, an API…</text>
+    <rect x="362" y="218" width="40" height="34" rx="3" fill="#f6f6f9" stroke="#555566" stroke-width="1.6"/>
+    <path d="M369,228 L395,228 M369,235 L395,235 M369,242 L387,242" stroke="#555566" stroke-width="1.4"/>
+    <text x="416" y="234" font-size="17" font-weight="700" fill="#111">environment</text>
+    <text x="416" y="253" font-size="13.5" fill="#555566">requirements, Docker…</text>
+    <text x="478" y="296" font-size="18" font-weight="700" fill="#111" text-anchor="middle">② Dig into the artifacts</text>
+    <text x="478" y="317" font-size="14" fill="#555566" text-anchor="middle">hopefully shared, linked (SWHID)</text>
+  </g>
+
+  <!-- step 2: glue, then (3) run and compare -->
+  <g>
+    <path d="M606,164 L632,164" stroke="#555566" stroke-width="2.4" marker-end="url(#rp-g)"/>
+    <rect x="636" y="94" width="210" height="140" rx="8" fill="#ffffff" stroke="#cc0000" stroke-width="2"/>
+    <text x="741" y="120" font-size="17" font-weight="700" fill="#cc0000" text-anchor="middle">glue / delta code</text>
+    <g font-size="14.5" fill="#111">
+      <text x="650" y="146">· install, pin dependencies</text>
+      <text x="650" y="168">· fix paths, formats, APIs</text>
+      <text x="650" y="190">· fill in the missing steps</text>
+      <text x="650" y="212">· port to today's libraries</text>
+    </g>
+    <path d="M848,164 L876,164" stroke="#555566" stroke-width="2.4" marker-end="url(#rp-g)"/>
+    <rect x="884" y="74" width="280" height="64" rx="6" fill="#1e1e2a"/>
+    <text x="896" y="98" font-size="13.5" fill="#7ee07e" font-family="'Latin Modern Mono', Menlo, monospace">$ make reproduce</text>
+    <text x="896" y="120" font-size="13.5" fill="#c8c8d4" font-family="'Latin Modern Mono', Menlo, monospace">… 3 h later: fig2.pdf, table3.csv</text>
+    <rect x="890" y="162" width="116" height="76" fill="#ffffff" stroke="#a87700" stroke-width="1.8"/>
+    <path d="M900,170 L900,230 L998,230" stroke="#555566" stroke-width="1" fill="none"/>
+    <rect x="910" y="200" width="14" height="30" fill="#a87700"/>
+    <rect x="932" y="182" width="14" height="48" fill="#a87700"/>
+    <rect x="954" y="208" width="14" height="22" fill="#a87700"/>
+    <rect x="976" y="190" width="14" height="40" fill="#a87700"/>
+    <rect x="1044" y="162" width="116" height="76" fill="#ffffff" stroke="#007a00" stroke-width="1.8"/>
+    <path d="M1054,170 L1054,230 L1152,230" stroke="#555566" stroke-width="1" fill="none"/>
+    <rect x="1064" y="202" width="14" height="28" fill="#007a00"/>
+    <rect x="1086" y="185" width="14" height="45" fill="#007a00"/>
+    <rect x="1108" y="207" width="14" height="23" fill="#007a00"/>
+    <rect x="1130" y="186" width="14" height="44" fill="#007a00"/>
+    <path d="M1102,140 L1102,158" stroke="#555566" stroke-width="2" marker-end="url(#rp-g)"/>
+    <text x="1025" y="212" font-size="32" font-weight="700" fill="#111" text-anchor="middle">≈</text>
+    <text x="948" y="256" font-size="13.5" fill="#a87700" text-anchor="middle">the paper</text>
+    <text x="1102" y="256" font-size="13.5" fill="#007a00" text-anchor="middle">our run</text>
+    <text x="741" y="296" font-size="18" font-weight="700" fill="#cc0000" text-anchor="middle">make it run</text>
+    <text x="741" y="317" font-size="14" fill="#555566" text-anchor="middle">code to write… or to generate</text>
+    <text x="1025" y="296" font-size="18" font-weight="700" fill="#111" text-anchor="middle">③ Run, then compare</text>
+    <text x="1025" y="317" font-size="14" fill="#555566" text-anchor="middle">similar (not to say equal) results</text>
+  </g>
+
+  <!-- step 3: unknowns everywhere -->
+  <g>
+    <use href="#rp-q" x="40" y="64"/>
+    <use href="#rp-q" x="352" y="86"/>
+    <use href="#rp-q" x="354" y="218"/>
+    <use href="#rp-q" x="1025" y="166"/>
+    <rect x="10" y="334" width="1160" height="92" rx="8" fill="#fdf2f2" stroke="#cc0000" stroke-width="1.6" stroke-dasharray="7 4"/>
+    <text x="26" y="358" font-size="17" font-weight="700" fill="#cc0000">Lots of unknowns</text>
+    <text x="1154" y="358" font-size="15" font-style="italic" fill="#cc0000" text-anchor="end">→ many candidate variants</text>
+    <g font-size="15.5" fill="#111">
+      <text x="26" y="386">unstated parameters, implicit steps</text>
+      <text x="26" y="410">ambiguous claims: one- or two-sided?</text>
+      <text x="356" y="386">artifacts <tspan font-weight="700">incomplete</tspan>: a step, a file missing</text>
+      <text x="356" y="410"><tspan font-weight="700">unsound</tspan> (a bug) · <tspan font-weight="700">inconsistent</tspan> (paper ≠ code)</text>
+      <text x="800" y="386">which library versions? which seed?</text>
+      <text x="800" y="410">which OS, hardware, data version?</text>
+    </g>
+  </g>
+
+  <!-- step 4: mismatch, retry: a search -->
+  <g>
+    <path d="M1030,72 C1030,2 752,2 752,90" stroke="#cc0000" stroke-width="2.6" stroke-dasharray="7 4" fill="none" marker-end="url(#rp-r)"/>
+    <rect x="770" y="6" width="244" height="26" rx="13" fill="#ffffff" stroke="#cc0000" stroke-width="1.4"/>
+    <text x="892" y="24" font-size="14" fill="#cc0000" text-anchor="middle">≠ ? another version, parameter…</text>
+    <text x="892" y="58" font-size="15" font-weight="700" fill="#cc0000" text-anchor="middle">retry: a search</text>
+  </g>
+
+  <!-- step 5: with or without AI -->
+  <g class="fragment">
+    <rect x="10" y="438" width="575" height="76" rx="8" fill="#e8f3e8" stroke="#007a00" stroke-width="1.6"/>
+    <text x="26" y="468" font-size="16" fill="#111"><tspan font-weight="700" fill="#007a00">Humans</tspan>: students (2024), weeks of work</text>
+    <text x="26" y="496" font-size="15" fill="#333">Docker, CI, pinned versions… the bottleneck: human time</text>
+  </g>
+  <g class="fragment" data-with-prev="1">
+    <rect x="595" y="438" width="575" height="76" rx="8" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+    <text x="611" y="468" font-size="16" fill="#111"><tspan font-weight="700" fill="#cc0000">Coding agents</tspan>: every step, in minutes to hours</text>
+    <text x="611" y="496" font-size="15" fill="#333">reads the PDF, digs, glues, runs, compares… and makes every choice</text>
+  </g>
+</svg>

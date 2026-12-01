@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 300" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="rp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/>
+    </marker>
+    <marker id="rp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#a87700"/>
+    </marker>
+  </defs>
+
+  <g stroke-width="2">
+    <rect x="4" y="44" width="250" height="110" rx="8" fill="#ebebf7" stroke="#3333b3"/>
+    <rect x="320" y="44" width="270" height="110" rx="8" fill="#f9e8e8" stroke="#cc0000"/>
+    <rect x="656" y="44" width="250" height="110" rx="8" fill="#e8f3e8" stroke="#007a00"/>
+    <rect x="972" y="44" width="204" height="110" rx="8" fill="#fbf3dc" stroke="#a87700"/>
+    <rect x="320" y="206" width="270" height="86" rx="8" fill="#f6f6f9" stroke="#555566"/>
+    <rect x="656" y="206" width="520" height="86" rx="8" fill="#f6f6f9" stroke="#555566"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="129" y="80" font-size="20" font-weight="700" fill="#111">The full paper</text>
+    <text x="129" y="106" font-size="15" fill="#333">+ the list of figures and</text>
+    <text x="129" y="126" font-size="15" fill="#333">tables to reproduce</text>
+
+    <text x="455" y="80" font-size="20" font-weight="700" fill="#111">A coding agent, as is</text>
+    <text x="455" y="106" font-size="15" fill="#333">re-implements, re-runs the analysis,</text>
+    <text x="455" y="126" font-size="15" fill="#333">the simulation, the ML pipeline</text>
+
+    <text x="781" y="80" font-size="20" font-weight="700" fill="#111">Every figure and</text>
+    <text x="781" y="104" font-size="20" font-weight="700" fill="#111">table, reproduced</text>
+    <text x="781" y="130" font-size="15" fill="#333">(a generated variant)</text>
+
+    <text x="1074" y="80" font-size="20" font-weight="700" fill="#111">Metrics</text>
+    <text x="1074" y="106" font-size="15" fill="#333">compared with</text>
+    <text x="1074" y="126" font-size="15" fill="#333">the originals</text>
+
+    <text x="455" y="240" font-size="18" font-weight="700" fill="#111">Artifacts</text>
+    <text x="455" y="266" font-size="15" fill="#333">execution traces + the code written</text>
+
+    <text x="916" y="240" font-size="18" font-weight="700" fill="#111">Post-hoc analysis, by an LLM or an agent</text>
+    <text x="916" y="266" font-size="15" fill="#333">how did it do it? which variants did it try? where did it cut corners?</text>
+  </g>
+
+  <g stroke="#3333b3" stroke-width="2.6" fill="none" marker-end="url(#rp-a)">
+    <path d="M256,99 L316,99"/>
+    <path d="M592,99 L652,99"/>
+    <path d="M908,99 L968,99"/>
+    <path d="M455,156 L455,202"/>
+    <path d="M592,249 L652,249"/>
+  </g>
+  <!-- the agent's own visual check -->
+  <path d="M781,42 L781,18 L470,18 L470,40" stroke="#a87700" stroke-width="2.2" stroke-dasharray="7 5" fill="none" marker-end="url(#rp-g)"/>
+  <text x="626" y="12" font-size="14" fill="#a87700" text-anchor="middle" font-style="italic">the agent looks at its own figures and edits: a loop it runs on its own (observed in traces)</text>
+</svg>

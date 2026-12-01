@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 496" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<text x="4" y="18" font-size="16" font-weight="700" fill="#111">GitHub repos matching “chess engine”, by language</text>
+<text x="112" y="48" font-size="15" fill="#111" text-anchor="end">Python</text>
+<path d="M120,35 L438.4,35 Q442.4,35 442.4,39 L442.4,47 Q442.4,51 438.4,51 L120,51 Z" fill="#3333b3"/>
+<text x="448.4" y="48" font-size="14" fill="#333">3,713</text>
+<text x="112" y="75" font-size="15" fill="#111" text-anchor="end">C++</text>
+<path d="M120,62 L416.0,62 Q420.0,62 420.0,66 L420.0,74 Q420.0,78 416.0,78 L120,78 Z" fill="#3333b3"/>
+<text x="426.0" y="75" font-size="14" fill="#333">3,454</text>
+<text x="112" y="102" font-size="15" fill="#111" text-anchor="end">Java</text>
+<path d="M120,89 L227.9,89 Q231.9,89 231.9,93 L231.9,101 Q231.9,105 227.9,105 L120,105 Z" fill="#3333b3"/>
+<text x="237.9" y="102" font-size="14" fill="#333">1,288</text>
+<text x="112" y="129" font-size="15" fill="#111" text-anchor="end">Rust</text>
+<path d="M120,116 L226.6,116 Q230.6,116 230.6,120 L230.6,128 Q230.6,132 226.6,132 L120,132 Z" fill="#3333b3"/>
+<text x="236.6" y="129" font-size="14" fill="#333">1,273</text>
+<text x="112" y="156" font-size="15" fill="#111" text-anchor="end">C</text>
+<path d="M120,143 L210.5,143 Q214.5,143 214.5,147 L214.5,155 Q214.5,159 210.5,159 L120,159 Z" fill="#3333b3"/>
+<text x="220.5" y="156" font-size="14" fill="#333">1,088</text>
+<text x="112" y="183" font-size="15" fill="#111" text-anchor="end">JavaScript</text>
+<path d="M120,170 L187.8,170 Q191.8,170 191.8,174 L191.8,182 Q191.8,186 187.8,186 L120,186 Z" fill="#3333b3"/>
+<text x="197.8" y="183" font-size="14" fill="#333">827</text>
+<text x="112" y="210" font-size="15" fill="#111" text-anchor="end">C#</text>
+<path d="M120,197 L167.8,197 Q171.8,197 171.8,201 L171.8,209 Q171.8,213 167.8,213 L120,213 Z" fill="#3333b3"/>
+<text x="177.8" y="210" font-size="14" fill="#333">596</text>
+<text x="112" y="237" font-size="15" fill="#111" text-anchor="end">TypeScript</text>
+<path d="M120,224 L148.0,224 Q152.0,224 152.0,228 L152.0,236 Q152.0,240 148.0,240 L120,240 Z" fill="#3333b3"/>
+<text x="158.0" y="237" font-size="14" fill="#333">368</text>
+<text x="112" y="264" font-size="15" fill="#111" text-anchor="end">Go</text>
+<path d="M120,251 L147.5,251 Q151.5,251 151.5,255 L151.5,263 Q151.5,267 147.5,267 L120,267 Z" fill="#3333b3"/>
+<text x="157.5" y="264" font-size="14" fill="#333">363</text>
+<text x="112" y="289" font-size="15" fill="#555566" text-anchor="end">…</text>
+<text x="112" y="318" font-size="15" fill="#111" text-anchor="end">TeX</text>
+<path d="M120,305 L120.2,305 Q120.3,305 120.3,305.1736842105263 L120.3,320.8263157894737 Q120.3,321 120.2,321 L120,321 Z" fill="#3333b3"/>
+<text x="126.3" y="318" font-size="14" fill="#333">4</text>
+<text x="112" y="345" font-size="15" fill="#111" text-anchor="end">Brainfuck</text>
+<path d="M120,332 L120.1,332 Q120.2,332 120.2,332.08684210526314 L120.2,347.91315789473686 Q120.2,348 120.1,348 L120,348 Z" fill="#3333b3"/>
+<text x="126.2" y="345" font-size="14" fill="#333">2</text>
+<text x="112" y="372" font-size="15" fill="#111" text-anchor="end">COBOL</text>
+<path d="M120,359 L120.0,359 Q120.1,359 120.1,359.0434210526316 L120.1,374.9565789473684 Q120.1,375 120.0,375 L120,375 Z" fill="#3333b3"/>
+<text x="126.1" y="372" font-size="14" fill="#333">1</text>
+<text x="112" y="399" font-size="15" fill="#111" text-anchor="end">Rocq (Coq)</text>
+<path d="M120,386 L120.0,386 Q120.1,386 120.1,386.0434210526316 L120.1,401.9565789473684 Q120.1,402 120.0,402 L120,402 Z" fill="#3333b3"/>
+<text x="126.1" y="399" font-size="14" fill="#333">1</text>
+<text x="112" y="426" font-size="15" fill="#111" text-anchor="end">APL</text>
+<text x="126.0" y="426" font-size="14" fill="#333">0</text>
+<text x="112" y="453" font-size="15" fill="#111" text-anchor="end">SQL</text>
+<text x="126.0" y="453" font-size="14" fill="#333">0</text>
+<line x1="120" y1="28" x2="120" y2="462" stroke="#9a9ab0" stroke-width="1"/>
+<text x="4" y="486" font-size="13" fill="#555566">~15,700 repositories in all · GitHub search API, 27 Oct. 2026 · primary language</text>
+<g>
+<text x="160" y="318" font-size="14" fill="#cc0000" font-style="italic">← 1 of the 4 is ours: TeXCCChess</text>
+<text x="160" y="345" font-size="14" fill="#cc0000" font-style="italic">← 1 of the 2 is ours: BFChess</text>
+<text x="160" y="372" font-size="14" fill="#cc0000" font-style="italic">← the only one: ours (Codex)</text>
+<text x="160" y="399" font-size="14" fill="#cc0000" font-style="italic">← the only one: ours (Claude Code)</text>
+<text x="160" y="426" font-size="14" fill="#cc0000" font-style="italic">← 0 found by search; ours exists (agent-built)</text>
+<text x="160" y="453" font-size="14" fill="#cc0000" font-style="italic">← 0 found by search; ours exists (agent-built)</text>
+</g>
+</svg>

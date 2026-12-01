@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 480" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="cs-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+<marker id="cs-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/></marker>
+<marker id="cs-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+<marker id="cs-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a87700"/></marker>
+<marker id="cs-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#007a00"/></marker>
+</defs>
+<defs><radialGradient id="cs-gold" cx="35%" cy="32%" r="72%"><stop offset="0" stop-color="#ffe7a0"/><stop offset="0.55" stop-color="#d9a325"/><stop offset="1" stop-color="#8f6200"/></radialGradient><linearGradient id="cs-pa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff8e4"/><stop offset="1" stop-color="#f6e2a8"/></linearGradient><linearGradient id="cs-pg" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3f3"/><stop offset="1" stop-color="#f7cfd3"/></linearGradient><linearGradient id="cs-bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a9ab0"/><stop offset="0.45" stop-color="#ffffff"/><stop offset="0.6" stop-color="#e6e6f0"/><stop offset="1" stop-color="#9a9ab0"/></linearGradient></defs>
+<g>
+<rect x="0" y="0" width="582" height="480" rx="16" fill="#f3f3f6"/>
+<text x="20.0" y="40.0" font-size="25" fill="#111111" font-weight="700">A technical challenge…</text>
+<path d="M108,78 L140,78 L152,90 L152,134 L108,134 Z" fill="#ffffff" stroke="#555566" stroke-width="1.8"/>
+<path d="M140,78 L140,90 L152,90" fill="#f3f3f6" stroke="#555566" stroke-width="1.2"/>
+<rect x="115" y="92" width="30" height="2.6" fill="#b8b8c8"/>
+<rect x="115" y="101" width="30" height="2.6" fill="#b8b8c8"/>
+<rect x="115" y="110" width="30" height="2.6" fill="#b8b8c8"/>
+<rect x="115" y="119" width="18" height="2.6" fill="#b8b8c8"/>
+<path d="M130,140 L130,176" stroke="#555566" stroke-width="2.2" fill="none" marker-end="url(#cs-g)"/>
+<circle cx="91.0" cy="232.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="117.0" cy="232.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="143.0" cy="232.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="169.0" cy="232.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="78.0" cy="255.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="104.0" cy="255.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="130.0" cy="255.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="156.0" cy="255.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="182.0" cy="255.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="65.0" cy="277.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="91.0" cy="277.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="117.0" cy="277.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="143.0" cy="277.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="169.0" cy="277.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="195.0" cy="277.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="52.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="78.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="104.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="130.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="156.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="182.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="208.0" cy="300.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="65.0" cy="322.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="91.0" cy="322.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="117.0" cy="322.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="143.0" cy="322.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="169.0" cy="322.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="195.0" cy="322.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="78.0" cy="345.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="104.0" cy="345.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="130.0" cy="345.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="156.0" cy="345.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="182.0" cy="345.0" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="91.0" cy="367.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="117.0" cy="367.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="143.0" cy="367.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<circle cx="169.0" cy="367.5" r="8.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="1.0"/>
+<text x="262.0" y="136.0" font-size="18" fill="#111111" font-weight="700">Many variants fit the paper</text>
+<text x="262.0" y="158.0" font-size="15.5" fill="#555566">which one did the authors run?</text>
+</g>
+<g>
+<circle cx="130.0" cy="300.0" r="11" fill="#f3f3f6"/>
+<circle cx="130.0" cy="300.0" r="10" fill="url(#cs-gold)"/>
+<circle cx="78.0" cy="255.0" r="11" fill="#f3f3f6"/>
+<circle cx="78.0" cy="255.0" r="9" fill="#f3f3f6" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+<path d="M74.0,250.9 L82.0,259.0 M82.0,250.9 L74.0,259.0" stroke="#9a9ab0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="156.0" cy="300.0" r="11" fill="#f3f3f6"/>
+<circle cx="156.0" cy="300.0" r="9" fill="#fbd9dc" stroke="#cc0000" stroke-width="2.2" stroke-dasharray="3.5 2.0"/>
+<path d="M140.0,300.0 L147.0,300.0" stroke="#cc0000" stroke-width="2"/>
+<text x="262.0" y="236.0" font-size="18" fill="#111111" font-weight="700">The artifact: one variant… if any</text>
+<text x="262.0" y="258.0" font-size="15.5" fill="#555566">it rots; the glue that makes it run</text>
+<text x="262.0" y="280.0" font-size="15.5" fill="#555566">is yet another variant</text>
+</g>
+<g>
+<circle cx="78.0" cy="209.9" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="104.0" cy="209.9" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="130.0" cy="209.9" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="156.0" cy="209.9" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="182.0" cy="209.9" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="65.0" cy="232.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="195.0" cy="232.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="52.0" cy="255.0" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="208.0" cy="255.0" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="39.0" cy="277.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="221.0" cy="277.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="26.0" cy="300.0" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="234.0" cy="300.0" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="39.0" cy="322.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="221.0" cy="322.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="52.0" cy="345.0" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="208.0" cy="345.0" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="65.0" cy="367.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="195.0" cy="367.5" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="78.0" cy="390.1" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="104.0" cy="390.1" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="130.0" cy="390.1" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="156.0" cy="390.1" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<circle cx="182.0" cy="390.1" r="7.5" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.6"/>
+<text x="262.0" y="346.0" font-size="18" fill="#111111" font-weight="700">Unknowns multiply them</text>
+<text x="262.0" y="368.0" font-size="15.5" fill="#555566">versions × parameters × environments</text>
+<text x="262.0" y="390.0" font-size="15.5" fill="#cc0000" font-weight="700">a mismatch… but which variant?</text>
+</g>
+<g class="fragment">
+<rect x="598" y="0" width="582" height="480" rx="16" fill="#e8f3e8"/>
+<text x="618.0" y="40.0" font-size="25" fill="#007a00" font-weight="700">…and a solution</text>
+<text x="618.0" y="64.0" font-size="15.5" fill="#555566" font-style="italic">generate variants on purpose: by hand… or by agents, in hours</text>
+<path d="M614,95 L638,95 L650,107 L650,145 L614,145 Z" fill="#ffffff" stroke="#555566" stroke-width="1.8"/>
+<path d="M638,95 L638,107 L650,107" fill="#f3f3f6" stroke="#555566" stroke-width="1.2"/>
+<rect x="621" y="109" width="22" height="2.6" fill="#b8b8c8"/>
+<rect x="621" y="118" width="22" height="2.6" fill="#b8b8c8"/>
+<rect x="621" y="127" width="22" height="2.6" fill="#b8b8c8"/>
+<rect x="621" y="136" width="13" height="2.6" fill="#b8b8c8"/>
+<path d="M660,118 L686,118" stroke="#cc0000" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#cs-r)"/>
+<circle cx="712.0" cy="116.0" r="13" fill="#ffffff" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5.0 2.9"/>
+<text x="756" y="114" font-size="18" fill="#111111"><tspan font-weight="700">Re-implement</tspan><tspan font-size="15" fill="#555566"> · prose → code</tspan></text>
+<text x="756.0" y="137.0" font-size="15" fill="#111111">no code archived: regenerate it from the paper</text>
+<rect x="1064.75" y="99" width="101" height="20" rx="10" fill="#ebebf7" stroke="#3333b3" stroke-width="1.3"/>
+<text x="1072.8" y="114.0" font-size="12.5" fill="#3333b3" font-weight="700" letter-spacing="0.05em">REPRODUCE</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M612,150 L1166,150" stroke="#c9dfc9" stroke-width="1"/>
+<circle cx="632.0" cy="182.0" r="12" fill="#c8961e" stroke="#a87700" stroke-width="1.4"/>
+<text x="632.0" y="210.0" font-size="11.5" fill="#a87700" text-anchor="middle" font-weight="700">lang A</text>
+<path d="M660,184 L686,184" stroke="#cc0000" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#cs-r)"/>
+<circle cx="712.0" cy="182.0" r="13" fill="#ffffff" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5.0 2.9"/>
+<text x="712.0" y="210.0" font-size="11.5" fill="#cc0000" text-anchor="middle" font-weight="700">lang B</text>
+<text x="756" y="180" font-size="18" fill="#111111"><tspan font-weight="700">Port</tspan><tspan font-size="15" fill="#555566"> · to another language</tspan></text>
+<text x="756.0" y="203.0" font-size="15" fill="#111111">a second implementation tests the method</text>
+<rect x="957.5" y="165" width="101" height="20" rx="10" fill="#ebebf7" stroke="#3333b3" stroke-width="1.3"/>
+<text x="965.5" y="180.0" font-size="12.5" fill="#3333b3" font-weight="700" letter-spacing="0.05em">REPRODUCE</text>
+<rect x="1064.75" y="165" width="101" height="20" rx="10" fill="#e8f3e8" stroke="#007a00" stroke-width="1.3"/>
+<text x="1072.8" y="180.0" font-size="12.5" fill="#007a00" font-weight="700" letter-spacing="0.05em">REPLICATE</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M612,216 L1166,216" stroke="#c9dfc9" stroke-width="1"/>
+<circle cx="632.0" cy="248.0" r="12" fill="#c8961e" stroke="#a87700" stroke-width="1.4"/>
+<text x="632.0" y="276.0" font-size="11.5" fill="#a87700" text-anchor="middle" font-weight="700">v1</text>
+<path d="M660,250 L686,250" stroke="#cc0000" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#cs-r)"/>
+<circle cx="712.0" cy="248.0" r="13" fill="#ffffff" stroke="#cc0000" stroke-width="2.4" stroke-dasharray="5.0 2.9"/>
+<text x="712.0" y="276.0" font-size="11.5" fill="#cc0000" text-anchor="middle" font-weight="700">v2</text>
+<text x="756" y="246" font-size="18" fill="#111111"><tspan font-weight="700">Co-evolve</tspan><tspan font-size="15" fill="#555566"> · library versions</tspan></text>
+<text x="756.0" y="269.0" font-size="15" fill="#111111">new versions, other defaults: do the results hold?</text>
+<rect x="1064.75" y="231" width="101" height="20" rx="10" fill="#ebebf7" stroke="#3333b3" stroke-width="1.3"/>
+<text x="1072.8" y="246.0" font-size="12.5" fill="#3333b3" font-weight="700" letter-spacing="0.05em">REPRODUCE</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M612,282 L1166,282" stroke="#c9dfc9" stroke-width="1"/>
+<rect x="620" y="296" width="24" height="12" rx="3" fill="#fbf3dc" stroke="#a87700" stroke-width="1.5"/>
+<path d="M632,308 L612,322" stroke="#a87700" stroke-width="1.4"/>
+<rect x="604" y="322" width="16" height="11" rx="3" fill="#ffffff" stroke="#a87700" stroke-width="1.4"/>
+<path d="M632,308 L632,322" stroke="#a87700" stroke-width="1.4"/>
+<rect x="624" y="322" width="16" height="11" rx="3" fill="#ffffff" stroke="#a87700" stroke-width="1.4"/>
+<path d="M632,308 L652,322" stroke="#a87700" stroke-width="1.4"/>
+<rect x="644" y="322" width="16" height="11" rx="3" fill="#ffffff" stroke="#a87700" stroke-width="1.4"/>
+<path d="M660,316 L686,316" stroke="#cc0000" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#cs-r)"/>
+<circle cx="703.0" cy="306.0" r="7" fill="#ffffff" stroke="#cc0000" stroke-width="1.6" stroke-dasharray="2.7 1.6"/>
+<circle cx="721.0" cy="306.0" r="7" fill="#ffffff" stroke="#cc0000" stroke-width="1.6" stroke-dasharray="2.7 1.6"/>
+<circle cx="703.0" cy="324.0" r="7" fill="#ffffff" stroke="#cc0000" stroke-width="1.6" stroke-dasharray="2.7 1.6"/>
+<circle cx="721.0" cy="324.0" r="7" fill="#ffffff" stroke="#cc0000" stroke-width="1.6" stroke-dasharray="2.7 1.6"/>
+<text x="756" y="312" font-size="18" fill="#111111"><tspan font-weight="700">Configure</tspan><tspan font-size="15" fill="#555566"> · options, parameters</tspan></text>
+<text x="756.0" y="335.0" font-size="15" fill="#111111">a multiverse: which choices matter?</text>
+<rect x="1064.75" y="297" width="101" height="20" rx="10" fill="#e8f3e8" stroke="#007a00" stroke-width="1.3"/>
+<text x="1072.8" y="312.0" font-size="12.5" fill="#007a00" font-weight="700" letter-spacing="0.05em">REPLICATE</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M612,348 L1166,348" stroke="#c9dfc9" stroke-width="1"/>
+<rect x="610" y="366" width="44" height="32" rx="6" fill="#f6f6f9" stroke="#555566" stroke-width="1.8"/>
+<text x="632.0" y="387.0" font-size="13" fill="#111111" text-anchor="middle" font-weight="700">Data</text>
+<path d="M660,382 L686,382" stroke="#cc0000" stroke-width="2.4" fill="none" stroke-dasharray="6 4" marker-end="url(#cs-r)"/>
+<rect x="688" y="366" width="48" height="32" rx="6" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="712.0" y="387.0" font-size="13" fill="#111111" text-anchor="middle" font-weight="700">Data′</text>
+<text x="756" y="378" font-size="18" fill="#111111"><tspan font-weight="700">New data</tspan><tspan font-size="15" fill="#555566"> · other samples</tspan></text>
+<text x="756.0" y="401.0" font-size="15" fill="#111111">other periods, other populations: does it generalize?</text>
+<rect x="1064.75" y="363" width="101" height="20" rx="10" fill="#e8f3e8" stroke="#007a00" stroke-width="1.3"/>
+<text x="1072.8" y="378.0" font-size="12.5" fill="#007a00" font-weight="700" letter-spacing="0.05em">REPLICATE</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M612,434 L1166,434" stroke="#007a00" stroke-width="1.4"/>
+<text x="618" y="462" font-size="15.5" fill="#111111"><tspan font-weight="700" fill="#007a00">Compare them:</tspan> disagreements reveal hidden choices, bugs… in the paper too</text>
+</g>
+</svg>

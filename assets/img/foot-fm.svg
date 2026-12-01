@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<g>
+<rect x="4" y="4" width="592" height="462" rx="8" fill="#f6f6f9" stroke="#c9c9d6" stroke-width="1.2"/>
+<rect x="4" y="4" width="592" height="28" rx="8" fill="#3333b3"/><rect x="4" y="18" width="592" height="14" fill="#3333b3"/>
+<text x="18.0" y="24.0" font-size="15" fill="#ffffff" font-weight="700">The variability choices, as a feature model</text>
+<rect x="538.0" y="2.0" width="44.8" height="33.6" rx="4.8" fill="#ffffff" stroke="#3333b3" stroke-width="1.4"/>
+<path d="M560.4,13.2 L547.6,24.4" stroke="#3333b3" stroke-width="1.2"/>
+<path d="M560.4,13.2 L560.4,24.4" stroke="#3333b3" stroke-width="1.2"/>
+<path d="M560.4,13.2 L573.2,24.4" stroke="#3333b3" stroke-width="1.2"/>
+<rect x="553.2" y="6.0" width="14.4" height="7.2" rx="1.6" fill="#3333b3"/>
+<rect x="542.0" y="24.4" width="11.2" height="7.2" rx="1.6" fill="#ffffff" stroke="#3333b3" stroke-width="1.2"/>
+<rect x="554.8" y="24.4" width="11.2" height="7.2" rx="1.6" fill="#ffffff" stroke="#3333b3" stroke-width="1.2"/>
+<rect x="567.6" y="24.4" width="11.2" height="7.2" rx="1.6" fill="#ffffff" stroke="#3333b3" stroke-width="1.2"/>
+<circle cx="547.6" cy="24.4" r="2.2" fill="#3333b3"/>
+<path d="M560.4,19.6 A6.4,6.4 0 0 0 565.2,17.4" stroke="#3333b3" stroke-width="1.3" fill="none"/>
+<text x="18.0" y="58.0" font-size="14" fill="#111111" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">Home_advantage_study</text>
+<text x="212.0" y="58.0" font-size="13" fill="#555566" font-family="'Latin Modern Mono', Menlo, monospace">// a variant = one choice per line</text>
+</g>
+<g>
+<text x="30.0" y="84.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">data:</text>
+<text x="112.0" y="84.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">understat_2021 | understat_2026</text>
+<text x="30.0" y="106.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">seasons:</text>
+<text x="112.0" y="106.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">2014–2020 | 2014–2024</text>
+<text x="30.0" y="128.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">leagues:</text>
+<text x="112.0" y="128.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">six (men) | + cups, others, women's</text>
+<rect class="tour-hl" x="14" y="67" width="572" height="70" rx="5" fill="none" stroke="#e0a800" stroke-width="2.2"/>
+</g>
+<g>
+<text x="30.0" y="158.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">outcome:</text>
+<text x="112.0" y="158.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">goals | points | xG | xPoints</text>
+<text x="580.0" y="175.0" font-size="12.5" fill="#555566" text-anchor="end" font-family="'Latin Modern Mono', Menlo, monospace">// the blog: several</text>
+<text x="30.0" y="197.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">xpoints:</text>
+<text x="112.0" y="197.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">understat_forecast | poisson_sim</text>
+<rect class="tour-hl" x="14" y="141" width="572" height="65" rx="5" fill="none" stroke="#e0a800" stroke-width="2.2"/>
+</g>
+<g>
+<text x="30.0" y="227.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">tests:</text>
+<text x="112.0" y="227.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">wilcoxon (home vs away)</text>
+<text x="30.0" y="249.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace"></text>
+<text x="112.0" y="249.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">mann_whitney (season vs season)</text>
+<text x="30.0" y="271.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">variable:</text>
+<text x="112.0" y="271.0" font-size="13.5" fill="#cc0000" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">per_match_home | per_team_gap</text>
+<text x="580.0" y="288.0" font-size="12.5" fill="#cc0000" text-anchor="end" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">// not stated</text>
+<rect class="tour-hl" x="14" y="210" width="572" height="87" rx="5" fill="none" stroke="#e0a800" stroke-width="2.2"/>
+</g>
+<g>
+<text x="30.0" y="318.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">sides:</text>
+<text x="112.0" y="318.0" font-size="13.5" fill="#cc0000" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">one | two</text>
+<text x="580.0" y="335.0" font-size="12.5" fill="#cc0000" text-anchor="end" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">// not stated: SciPy's default</text>
+<text x="30.0" y="357.0" font-size="13.5" fill="#3333b3" font-weight="700" font-family="'Latin Modern Mono', Menlo, monospace">alpha:</text>
+<text x="112.0" y="357.0" font-size="13.5" fill="#111111" font-family="'Latin Modern Mono', Menlo, monospace">0.05   correction: none | holm | …</text>
+<rect class="tour-hl" x="14" y="301" width="572" height="65" rx="5" fill="none" stroke="#e0a800" stroke-width="2.2"/>
+</g>
+<g>
+<path d="M18,383 L582,383" stroke="#c9c9d6" stroke-width="1.2"/>
+<text x="30.0" y="407.0" font-size="13.5" fill="#7a5500" font-weight="700">my blog:</text>
+<text x="112.0" y="407.0" font-size="13.5" fill="#111111">several outcomes · per_match_home · one (by default)</text>
+<text x="30.0" y="429.0" font-size="13.5" fill="#007a00" font-weight="700">students:</text>
+<text x="112.0" y="429.0" font-size="13.5" fill="#111111">per_match_home · two, then one (SciPy 1.6)</text>
+<text x="30.0" y="451.0" font-size="13.5" fill="#cc0000" font-weight="700">the agent:</text>
+<text x="112.0" y="451.0" font-size="13.5" fill="#111111">per_team_gap · two</text>
+</g>
+</svg>

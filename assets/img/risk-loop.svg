@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 540" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="rl-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+<marker id="rl-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/></marker>
+<marker id="rl-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+<marker id="rl-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a87700"/></marker>
+<marker id="rl-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#007a00"/></marker>
+</defs>
+<g>
+<path d="M1059.0,40 C1059.0,4 115.0,4 115.0,36" stroke="#555566" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#rl-g)"/>
+<text x="590.0" y="16.0" font-size="15" fill="#555566" text-anchor="middle" font-style="italic">↻ refine, explore again</text>
+<rect x="8" y="40" width="214" height="112" rx="10" fill="#ffffff" stroke="#c8c8d8" stroke-width="1.6"/>
+<circle cx="30" cy="66" r="13" fill="#3333b3"/>
+<text x="30.0" y="71.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="52.0" y="74.0" font-size="21" fill="#111111" font-weight="700">Model</text>
+<text x="22.0" y="108.0" font-size="16.5" fill="#111111">the variability space</text>
+<text x="22.0" y="132.0" font-size="16.5" fill="#555566">scientist + agent (UVL)</text>
+<rect x="172.0" y="48.0" width="40.3" height="30.2" rx="4.3" fill="#ffffff" stroke="#3333b3" stroke-width="1.4"/>
+<path d="M192.2,58.1 L180.6,68.2" stroke="#3333b3" stroke-width="1.1"/>
+<path d="M192.2,58.1 L192.2,68.2" stroke="#3333b3" stroke-width="1.1"/>
+<path d="M192.2,58.1 L203.7,68.2" stroke="#3333b3" stroke-width="1.1"/>
+<rect x="185.7" y="51.6" width="13.0" height="6.5" rx="1.4" fill="#3333b3"/>
+<rect x="175.6" y="68.2" width="10.1" height="6.5" rx="1.4" fill="#ffffff" stroke="#3333b3" stroke-width="1.1"/>
+<rect x="187.1" y="68.2" width="10.1" height="6.5" rx="1.4" fill="#ffffff" stroke="#3333b3" stroke-width="1.1"/>
+<rect x="198.6" y="68.2" width="10.1" height="6.5" rx="1.4" fill="#ffffff" stroke="#3333b3" stroke-width="1.1"/>
+<circle cx="180.6" cy="68.2" r="2.0" fill="#3333b3"/>
+<path d="M192.2,63.8 A5.8,5.8 0 0 0 196.5,61.9" stroke="#3333b3" stroke-width="1.2" fill="none"/>
+<path d="M224,96 L242,96" stroke="#555566" stroke-width="2.2" fill="none" marker-end="url(#rl-g)"/>
+<rect x="244" y="40" width="214" height="112" rx="10" fill="#ffffff" stroke="#c8c8d8" stroke-width="1.6"/>
+<circle cx="266" cy="66" r="13" fill="#3333b3"/>
+<text x="266.0" y="71.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="288.0" y="74.0" font-size="21" fill="#111111" font-weight="700">Sample</text>
+<text x="258.0" y="108.0" font-size="16.5" fill="#111111">which variants to run?</text>
+<text x="258.0" y="132.0" font-size="16.5" fill="#555566">budget, coverage</text>
+<path d="M460,96 L478,96" stroke="#555566" stroke-width="2.2" fill="none" marker-end="url(#rl-g)"/>
+<rect x="480" y="40" width="214" height="112" rx="10" fill="#ffffff" stroke="#c8c8d8" stroke-width="1.6"/>
+<circle cx="502" cy="66" r="13" fill="#3333b3"/>
+<text x="502.0" y="71.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="524.0" y="74.0" font-size="21" fill="#111111" font-weight="700">Generate</text>
+<text x="494.0" y="108.0" font-size="16.5" fill="#111111">each variant, coded</text>
+<text x="494.0" y="132.0" font-size="16.5" fill="#555566">coding agents (+ me)</text>
+<path d="M696,96 L714,96" stroke="#555566" stroke-width="2.2" fill="none" marker-end="url(#rl-g)"/>
+<rect x="716" y="40" width="214" height="112" rx="10" fill="#ffffff" stroke="#c8c8d8" stroke-width="1.6"/>
+<circle cx="738" cy="66" r="13" fill="#3333b3"/>
+<text x="738.0" y="71.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="760.0" y="74.0" font-size="21" fill="#111111" font-weight="700">Observe</text>
+<text x="730.0" y="108.0" font-size="16.5" fill="#111111">run, test, measure</text>
+<text x="730.0" y="132.0" font-size="16.5" fill="#555566">pipelines, games, builds</text>
+<path d="M932,96 L950,96" stroke="#555566" stroke-width="2.2" fill="none" marker-end="url(#rl-g)"/>
+<rect x="952" y="40" width="214" height="112" rx="10" fill="#ffffff" stroke="#c8c8d8" stroke-width="1.6"/>
+<circle cx="974" cy="66" r="13" fill="#3333b3"/>
+<text x="974.0" y="71.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="996.0" y="74.0" font-size="21" fill="#111111" font-weight="700">Learn</text>
+<text x="966.0" y="108.0" font-size="16.5" fill="#111111">interpret, explain</text>
+<text x="966.0" y="132.0" font-size="16.5" fill="#555566">then refine the model</text>
+</g>
+<g class="fragment">
+<path d="M115.0,154 L115.0,174" stroke="#cc0000" stroke-width="2.2" fill="none" marker-end="url(#rl-r)"/>
+<rect x="8" y="178" width="214" height="168" rx="10" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+<text x="20.0" y="206.0" font-size="17" fill="#cc0000" font-weight="700">Wrong variability space</text>
+<text x="20.0" y="237.0" font-size="17.5" fill="#111111">the test's sides: never</text>
+<text x="20.0" y="264.0" font-size="17.5" fill="#111111">modelled (football)</text>
+<text x="20.0" y="291.0" font-size="17.5" fill="#111111">58 features: the right</text>
+<text x="20.0" y="318.0" font-size="17.5" fill="#111111">ones? (Haaland)</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M351.0,154 L351.0,174" stroke="#cc0000" stroke-width="2.2" fill="none" marker-end="url(#rl-r)"/>
+<rect x="244" y="178" width="214" height="168" rx="10" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+<text x="256.0" y="206.0" font-size="17" fill="#cc0000" font-weight="700">Too many variants</text>
+<text x="256.0" y="237.0" font-size="17.5" fill="#111111">Linux: 10<tspan baseline-shift="super" font-size="11">6000</tspan> variants</text>
+<text x="256.0" y="264.0" font-size="17.5" fill="#111111">Haaland: 3,978,240</text>
+<text x="256.0" y="291.0" font-size="17.5" fill="#111111">which sample?</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M587.0,154 L587.0,174" stroke="#cc0000" stroke-width="2.2" fill="none" marker-end="url(#rl-r)"/>
+<rect x="480" y="178" width="214" height="168" rx="10" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+<text x="492.0" y="206.0" font-size="17" fill="#cc0000" font-weight="700">Wrong variants</text>
+<text x="492.0" y="237.0" font-size="17.5" fill="#111111">a fake erratum (Liskov)</text>
+<text x="492.0" y="264.0" font-size="17.5" fill="#111111">Lua inside a “TeX”</text>
+<text x="492.0" y="291.0" font-size="17.5" fill="#111111">engine (chess)</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M823.0,154 L823.0,174" stroke="#cc0000" stroke-width="2.2" fill="none" marker-end="url(#rl-r)"/>
+<rect x="716" y="178" width="214" height="168" rx="10" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+<text x="728.0" y="206.0" font-size="17" fill="#cc0000" font-weight="700">Trusting the measure</text>
+<text x="728.0" y="237.0" font-size="17.5" fill="#111111">“verified” on one</text>
+<text x="728.0" y="264.0" font-size="17.5" fill="#111111">position (Liskov)</text>
+<text x="728.0" y="291.0" font-size="17.5" fill="#111111">+348 Elo, self-claimed</text>
+</g>
+<g class="fragment" data-with-prev="1">
+<path d="M1059.0,154 L1059.0,174" stroke="#cc0000" stroke-width="2.2" fill="none" marker-end="url(#rl-r)"/>
+<rect x="952" y="178" width="214" height="168" rx="10" fill="#f9e8e8" stroke="#cc0000" stroke-width="1.6"/>
+<text x="964.0" y="206.0" font-size="17" fill="#cc0000" font-weight="700">Overclaiming</text>
+<text x="964.0" y="237.0" font-size="17.5" fill="#111111">“every prior season”</text>
+<text x="964.0" y="264.0" font-size="17.5" fill="#111111">“Understat retrofits</text>
+<text x="964.0" y="291.0" font-size="17.5" fill="#111111">xG”: a false cause</text>
+</g>
+<g class="fragment">
+<rect x="8" y="366" width="1158" height="162" rx="10" fill="#e8f3e8" stroke="#007a00" stroke-width="1.6"/>
+<text x="26.0" y="399.0" font-size="22" fill="#007a00" font-weight="700">Humans + agents, at every step</text>
+<text x="26.0" y="436.0" font-size="20" fill="#111111" font-weight="700">variability modelling</text>
+<text x="310.0" y="436.0" font-size="20" fill="#111111">scopes the experiments: the features, the constraints, the sample (①②)</text>
+</g>
+<g class="fragment">
+<text x="26.0" y="470.0" font-size="20" fill="#111111" font-weight="700">domain expertise</text>
+<text x="310.0" y="470.0" font-size="20" fill="#111111">reviews, guides, interprets the variants and their results (③④⑤)</text>
+</g>
+<g class="fragment">
+<text x="26.0" y="504.0" font-size="20" fill="#111111" font-weight="700">oracles outside the loop</text>
+<text x="310.0" y="504.0" font-size="20" fill="#111111">students, a second agent, the archive (Software Heritage), printed games</text>
+</g>
+</svg>

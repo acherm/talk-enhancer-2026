@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 470" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="lq-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+<marker id="lq-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/></marker>
+<marker id="lq-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+<marker id="lq-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a87700"/></marker>
+<marker id="lq-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#007a00"/></marker>
+</defs>
+<g>
+<rect x="40" y="362" width="46" height="46" fill="#d9d9e6"/>
+<rect x="40" y="316" width="46" height="46" fill="#f5f5fa"/>
+<rect x="40" y="270" width="46" height="46" fill="#d9d9e6"/>
+<rect x="40" y="224" width="46" height="46" fill="#f5f5fa"/>
+<rect x="40" y="178" width="46" height="46" fill="#d9d9e6"/>
+<rect x="40" y="132" width="46" height="46" fill="#f5f5fa"/>
+<rect x="40" y="86" width="46" height="46" fill="#d9d9e6"/>
+<rect x="40" y="40" width="46" height="46" fill="#f5f5fa"/>
+<rect x="86" y="362" width="46" height="46" fill="#f5f5fa"/>
+<rect x="86" y="316" width="46" height="46" fill="#d9d9e6"/>
+<rect x="86" y="270" width="46" height="46" fill="#f5f5fa"/>
+<rect x="86" y="224" width="46" height="46" fill="#d9d9e6"/>
+<rect x="86" y="178" width="46" height="46" fill="#f5f5fa"/>
+<rect x="86" y="132" width="46" height="46" fill="#d9d9e6"/>
+<rect x="86" y="86" width="46" height="46" fill="#f5f5fa"/>
+<rect x="86" y="40" width="46" height="46" fill="#d9d9e6"/>
+<rect x="132" y="362" width="46" height="46" fill="#d9d9e6"/>
+<rect x="132" y="316" width="46" height="46" fill="#f5f5fa"/>
+<rect x="132" y="270" width="46" height="46" fill="#d9d9e6"/>
+<rect x="132" y="224" width="46" height="46" fill="#f5f5fa"/>
+<rect x="132" y="178" width="46" height="46" fill="#d9d9e6"/>
+<rect x="132" y="132" width="46" height="46" fill="#f5f5fa"/>
+<rect x="132" y="86" width="46" height="46" fill="#d9d9e6"/>
+<rect x="132" y="40" width="46" height="46" fill="#f5f5fa"/>
+<rect x="178" y="362" width="46" height="46" fill="#f5f5fa"/>
+<rect x="178" y="316" width="46" height="46" fill="#d9d9e6"/>
+<rect x="178" y="270" width="46" height="46" fill="#f5f5fa"/>
+<rect x="178" y="224" width="46" height="46" fill="#d9d9e6"/>
+<rect x="178" y="178" width="46" height="46" fill="#f5f5fa"/>
+<rect x="178" y="132" width="46" height="46" fill="#d9d9e6"/>
+<rect x="178" y="86" width="46" height="46" fill="#f5f5fa"/>
+<rect x="178" y="40" width="46" height="46" fill="#d9d9e6"/>
+<rect x="224" y="362" width="46" height="46" fill="#d9d9e6"/>
+<rect x="224" y="316" width="46" height="46" fill="#f5f5fa"/>
+<rect x="224" y="270" width="46" height="46" fill="#d9d9e6"/>
+<rect x="224" y="224" width="46" height="46" fill="#f5f5fa"/>
+<rect x="224" y="178" width="46" height="46" fill="#d9d9e6"/>
+<rect x="224" y="132" width="46" height="46" fill="#f5f5fa"/>
+<rect x="224" y="86" width="46" height="46" fill="#d9d9e6"/>
+<rect x="224" y="40" width="46" height="46" fill="#f5f5fa"/>
+<rect x="270" y="362" width="46" height="46" fill="#f5f5fa"/>
+<rect x="270" y="316" width="46" height="46" fill="#d9d9e6"/>
+<rect x="270" y="270" width="46" height="46" fill="#f5f5fa"/>
+<rect x="270" y="224" width="46" height="46" fill="#d9d9e6"/>
+<rect x="270" y="178" width="46" height="46" fill="#f5f5fa"/>
+<rect x="270" y="132" width="46" height="46" fill="#d9d9e6"/>
+<rect x="270" y="86" width="46" height="46" fill="#f5f5fa"/>
+<rect x="270" y="40" width="46" height="46" fill="#d9d9e6"/>
+<rect x="316" y="362" width="46" height="46" fill="#d9d9e6"/>
+<rect x="316" y="316" width="46" height="46" fill="#f5f5fa"/>
+<rect x="316" y="270" width="46" height="46" fill="#d9d9e6"/>
+<rect x="316" y="224" width="46" height="46" fill="#f5f5fa"/>
+<rect x="316" y="178" width="46" height="46" fill="#d9d9e6"/>
+<rect x="316" y="132" width="46" height="46" fill="#f5f5fa"/>
+<rect x="316" y="86" width="46" height="46" fill="#d9d9e6"/>
+<rect x="316" y="40" width="46" height="46" fill="#f5f5fa"/>
+<rect x="362" y="362" width="46" height="46" fill="#f5f5fa"/>
+<rect x="362" y="316" width="46" height="46" fill="#d9d9e6"/>
+<rect x="362" y="270" width="46" height="46" fill="#f5f5fa"/>
+<rect x="362" y="224" width="46" height="46" fill="#d9d9e6"/>
+<rect x="362" y="178" width="46" height="46" fill="#f5f5fa"/>
+<rect x="362" y="132" width="46" height="46" fill="#d9d9e6"/>
+<rect x="362" y="86" width="46" height="46" fill="#f5f5fa"/>
+<rect x="362" y="40" width="46" height="46" fill="#d9d9e6"/>
+<rect x="40" y="40" width="368" height="368" fill="none" stroke="#555566" stroke-width="1.5"/>
+<text x="63.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">a</text>
+<text x="28.0" y="390.0" font-size="13" fill="#555566" text-anchor="middle">1</text>
+<text x="109.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">b</text>
+<text x="28.0" y="344.0" font-size="13" fill="#555566" text-anchor="middle">2</text>
+<text x="155.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">c</text>
+<text x="28.0" y="298.0" font-size="13" fill="#555566" text-anchor="middle">3</text>
+<text x="201.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">d</text>
+<text x="28.0" y="252.0" font-size="13" fill="#555566" text-anchor="middle">4</text>
+<text x="247.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">e</text>
+<text x="28.0" y="206.0" font-size="13" fill="#555566" text-anchor="middle">5</text>
+<text x="293.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">f</text>
+<text x="28.0" y="160.0" font-size="13" fill="#555566" text-anchor="middle">6</text>
+<text x="339.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">g</text>
+<text x="28.0" y="114.0" font-size="13" fill="#555566" text-anchor="middle">7</text>
+<text x="385.0" y="426.0" font-size="13" fill="#555566" text-anchor="middle">h</text>
+<text x="28.0" y="68.0" font-size="13" fill="#555566" text-anchor="middle">8</text>
+</g>
+<g class="fragment">
+<rect x="224" y="40" width="184" height="184" fill="#f2c94c" opacity="0.55"/>
+<path d="M40,247.0 L408,247.0 M201.0,40 L201.0,408" stroke="#3333b3" stroke-width="3" stroke-dasharray="8 5"/>
+</g>
+<g>
+<text x="155.0" y="305.9" font-size="36" fill="#111111" text-anchor="middle" font-family="DejaVu Sans, Arial Unicode MS, sans-serif">♔</text>
+<text x="201.0" y="259.9" font-size="36" fill="#111111" text-anchor="middle" font-family="DejaVu Sans, Arial Unicode MS, sans-serif">♖</text>
+<text x="293.0" y="167.9" font-size="36" fill="#111111" text-anchor="middle" font-family="DejaVu Sans, Arial Unicode MS, sans-serif">♚</text>
+</g>
+<g class="fragment">
+<text x="420.0" y="66.0" font-size="17" fill="#111111" font-weight="700">The book: “drive the opposing King to the last line”</text>
+<text x="420.0" y="89.0" font-size="17" fill="#111111">the rook cuts the board: the black king is boxed in,</text>
+<text x="420.0" y="111.0" font-size="17" fill="#111111">the white king outside</text>
+<text x="420.0" y="140.0" font-size="17" fill="#a87700" font-weight="700">the box: 16 squares; the plan is to shrink it</text>
+</g>
+<g class="fragment">
+<path d="M165.0,283.0 L189.0,259.0" stroke="#007a00" stroke-width="3.4" marker-end="url(#lq-v)"/>
+<text x="420.0" y="178.0" font-size="17" fill="#007a00" font-weight="700">and keep the rook safe, next to the white king</text>
+<text x="420.0" y="200.0" font-size="16" fill="#555566">(or the black king takes it)</text>
+</g>
+<g class="fragment">
+<text x="420.0" y="240.0" font-size="17" fill="#111111" font-weight="700">The plan, as five stages (White's progress: higher = closer to mate):</text>
+<circle cx="438" cy="264" r="11" fill="#ffffff" stroke="#a87700" stroke-width="2"/>
+<text x="438.0" y="269.0" font-size="14" fill="#111111" text-anchor="middle" font-weight="700">4</text>
+<text x="458.0" y="270.0" font-size="16" fill="#a87700">checkmate</text>
+<circle cx="438" cy="291" r="11" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="438.0" y="296.0" font-size="14" fill="#111111" text-anchor="middle" font-weight="700">3</text>
+<text x="458.0" y="297.0" font-size="16" fill="#111111">the box is down to 2 squares</text>
+<rect x="414" y="305" width="560" height="26" rx="5" fill="#ebebf7"/>
+<circle cx="438" cy="318" r="11" fill="#ffffff" stroke="#3333b3" stroke-width="2"/>
+<text x="438.0" y="323.0" font-size="14" fill="#111111" text-anchor="middle" font-weight="700">2</text>
+<text x="458.0" y="324.0" font-size="16" fill="#111111" font-weight="700">boxed in, the rook safe</text>
+<text x="968.0" y="324.0" font-size="15" fill="#3333b3" text-anchor="end" font-weight="700">← this position</text>
+<circle cx="438" cy="345" r="11" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+<text x="438.0" y="350.0" font-size="14" fill="#111111" text-anchor="middle" font-weight="700">1</text>
+<text x="458.0" y="351.0" font-size="16" fill="#111111">anything else</text>
+<circle cx="438" cy="372" r="11" fill="#ffffff" stroke="#555566" stroke-width="2"/>
+<text x="438.0" y="377.0" font-size="14" fill="#111111" text-anchor="middle" font-weight="700">0</text>
+<text x="458.0" y="378.0" font-size="16" fill="#555566">disaster: stalemate, or the rook is lost</text>
+</g>
+<g class="fragment">
+<rect x="414" y="410" width="752" height="52" rx="8" fill="#ffffff" stroke="#c8c8d8"/>
+<text x="428.0" y="432.0" font-size="15.5" fill="#007a00" font-weight="700">progress = a higher stage, or the same stage with a smaller box, whatever Black plays</text>
+<text x="428.0" y="453.0" font-size="15.5" fill="#cc0000" font-weight="700">disaster = never: the program drops any line that leads to it</text>
+</g>
+</svg>

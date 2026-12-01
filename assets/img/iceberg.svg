@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 640" font-family="Latin Modern Sans, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b6fb0"/><stop offset="1" stop-color="#0d2547"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfeaf7"/><stop offset="1" stop-color="#f7fafd"/></linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6e9f8"/><stop offset="1" stop-color="#7fb0dc"/></linearGradient>
+  </defs>
+  <rect width="540" height="240" fill="url(#sky)"/>
+  <rect y="240" width="540" height="400" fill="url(#sea)"/>
+  <!-- under water -->
+  <polygon points="95,240 445,240 480,320 478,410 430,510 345,595 265,620 180,580 100,490 62,390 70,300" fill="url(#ice)" opacity="0.92"/>
+  <!-- tip -->
+  <polygon points="118,240 170,150 215,85 270,28 315,80 360,140 395,190 425,240" fill="#ffffff" stroke="#b9cfe6" stroke-width="2"/>
+  <polygon points="270,28 315,80 360,140 395,190 425,240 330,240" fill="#e9f1fa"/>
+  <path d="M0 240 q 22.5 -6 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0 t 45 0" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.9"/>
+  <g font-size="19" font-weight="700" fill="#1a1a2e" text-anchor="middle">
+    <text x="270" y="112">hypothesis</text>
+    <text x="270" y="146">dataset</text>
+    <text x="270" y="180">algorithm</text>
+    <text x="270" y="216">programming language</text>
+  </g>
+  <g font-size="22" font-weight="700" fill="#0d2547" text-anchor="middle">
+    <text x="270" y="298">seeds, defaults</text>
+    <text x="270" y="344">versions</text>
+    <text x="270" y="390">libraries</text>
+    <text x="270" y="436">compiler + flags</text>
+    <text x="270" y="482">operating system</text>
+    <text x="270" y="528">hardware</text>
+  </g>
+  <text x="270" y="578" text-anchor="middle" font-size="26" fill="#0d2547">?</text>
+  <text x="10" y="268" font-size="15" font-weight="700" fill="#ffffff">never stated</text>
+</svg>

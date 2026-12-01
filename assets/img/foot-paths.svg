@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="'Latin Modern Sans', 'LM Sans 10', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="fp-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555566"/></marker>
+<marker id="fp-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3333b3"/></marker>
+<marker id="fp-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cc0000"/></marker>
+<marker id="fp-o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a87700"/></marker>
+<marker id="fp-v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#007a00"/></marker>
+</defs>
+<g>
+<path d="M64,210 C130,210 70,120 122.0,120 M298.0,120 C340,120 280,70 332.0,70 M528.0,70 L592,70" stroke="#d4d4de" stroke-width="2" fill="none"/>
+<path d="M64,210 C130,210 70,120 122.0,120 M298.0,120 C340,120 280,170 332.0,170 M528.0,170 L592,170" stroke="#d4d4de" stroke-width="2" fill="none"/>
+<path d="M64,210 C130,210 70,320 122.0,320 M298.0,320 C340,320 280,270 332.0,270 M528.0,270 L592,270" stroke="#d4d4de" stroke-width="2" fill="none"/>
+<path d="M64,210 C130,210 70,320 122.0,320 M298.0,320 C340,320 280,370 332.0,370 M528.0,370 L592,370" stroke="#d4d4de" stroke-width="2" fill="none"/>
+<text x="50.0" y="24.0" font-size="14" fill="#555566" text-anchor="middle" font-weight="700">data</text>
+<text x="210.0" y="24.0" font-size="14" fill="#555566" text-anchor="middle" font-weight="700">tested variable</text>
+<text x="430.0" y="24.0" font-size="14" fill="#555566" text-anchor="middle" font-weight="700">SciPy's default test</text>
+<text x="652.0" y="24.0" font-size="14" fill="#555566" text-anchor="middle" font-weight="700">p-value</text>
+<circle cx="50.0" cy="210.0" r="14" fill="#c8961e" stroke="#a87700" stroke-width="1.4"/>
+<text x="50.0" y="246.0" font-size="13.5" fill="#111111" text-anchor="middle">Understat</text>
+<text x="50.0" y="263.0" font-size="12" fill="#555566" text-anchor="middle">same data</text>
+<text x="50.0" y="278.0" font-size="12" fill="#555566" text-anchor="middle">2024 = 2026</text>
+<rect x="122.0" y="100" width="176" height="40" rx="20" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.8"/>
+<text x="210.0" y="117.0" font-size="14" fill="#111111" text-anchor="middle">per-match home xPoints</text>
+<text x="210.0" y="133.0" font-size="12" fill="#555566" text-anchor="middle">≈ 306 matches per season</text>
+<rect x="122.0" y="300" width="176" height="40" rx="20" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.8"/>
+<text x="210.0" y="317.0" font-size="14" fill="#111111" text-anchor="middle">per team: home − away</text>
+<text x="210.0" y="333.0" font-size="12" fill="#555566" text-anchor="middle">18 values per season</text>
+<rect x="332.0" y="50" width="196" height="40" rx="20" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.8"/>
+<text x="430.0" y="75.0" font-size="14.5" fill="#111111" text-anchor="middle">< 1.7: half the two-sided p</text>
+<rect x="332.0" y="150" width="196" height="40" rx="20" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.8"/>
+<text x="430.0" y="175.0" font-size="14.5" fill="#111111" text-anchor="middle">≥ 1.7: two-sided</text>
+<rect x="332.0" y="250" width="196" height="40" rx="20" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.8"/>
+<text x="430.0" y="275.0" font-size="14.5" fill="#111111" text-anchor="middle">≥ 1.7: two-sided</text>
+<rect x="332.0" y="350" width="196" height="40" rx="20" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.8"/>
+<text x="430.0" y="375.0" font-size="14.5" fill="#111111" text-anchor="middle">< 1.7: half the two-sided p</text>
+<rect x="594" y="48" width="116" height="44" rx="6" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<rect x="594" y="148" width="116" height="44" rx="6" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<rect x="594" y="248" width="116" height="44" rx="6" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+<rect x="594" y="348" width="116" height="44" rx="6" fill="#ffffff" stroke="#9a9ab0" stroke-width="1.4"/>
+</g>
+<g>
+<path d="M64,210 C130,210 70,120 122.0,120 M298.0,120 C340,120 280,70 332.0,70 M528.0,70 L592,70" stroke="#a87700" stroke-width="4.5" fill="none"/>
+<rect x="594" y="48" width="116" height="44" rx="6" fill="#fbf3dc" stroke="#a87700" stroke-width="2.2"/>
+<text x="652.0" y="71.0" font-size="19" fill="#a87700" text-anchor="middle" font-weight="700">0.231</text>
+<text x="652.0" y="86.0" font-size="11.5" fill="#111111" text-anchor="middle">my blog, 2021</text>
+</g>
+<g>
+<path d="M64,210 C130,210 70,120 122.0,120 M298.0,120 C340,120 280,170 332.0,170 M528.0,170 L592,170" stroke="#007a00" stroke-width="4.5" fill="none"/>
+<rect x="594" y="148" width="116" height="44" rx="6" fill="#e8f3e8" stroke="#007a00" stroke-width="2.2"/>
+<text x="652.0" y="171.0" font-size="19" fill="#007a00" text-anchor="middle" font-weight="700">0.463</text>
+<text x="652.0" y="186.0" font-size="11.5" fill="#111111" text-anchor="middle">students, 2024</text>
+</g>
+<g>
+<path d="M64,210 C130,210 70,320 122.0,320 M298.0,320 C340,320 280,270 332.0,270 M528.0,270 L592,270" stroke="#cc0000" stroke-width="4.5" fill="none"/>
+<rect x="594" y="248" width="116" height="44" rx="6" fill="#f9e8e8" stroke="#cc0000" stroke-width="2.2"/>
+<text x="652.0" y="271.0" font-size="19" fill="#cc0000" text-anchor="middle" font-weight="700">0.200</text>
+<text x="652.0" y="286.0" font-size="11.5" fill="#111111" text-anchor="middle">the agent, 2026</text>
+</g>
+<g>
+<path d="M64,210 C130,210 70,320 122.0,320 M298.0,320 C340,320 280,370 332.0,370 M528.0,370 L592,370" stroke="#555566" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+<rect x="594" y="348" width="116" height="44" rx="6" fill="#f3f3f6" stroke="#555566" stroke-width="2.2"/>
+<text x="652.0" y="371.0" font-size="19" fill="#555566" text-anchor="middle" font-weight="700">0.100</text>
+<text x="652.0" y="386.0" font-size="11.5" fill="#111111" text-anchor="middle">never tried</text>
+</g>
+</svg>
